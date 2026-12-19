@@ -1,10 +1,14 @@
+"""Unit tests for the EmotionDetection package."""
 import unittest
 
 from EmotionDetection.emotion_detection import emotion_detector
 
 
 class TestEmotionDetector(unittest.TestCase):
+    """Tests for the emotion_detector function."""
+
     def test_emotion_detector(self):
+        """Check the dominant emotion for each sample statement."""
         self.assertEqual(emotion_detector("I am glad this happened")['dominant_emotion'], 'joy')
         self.assertEqual(emotion_detector("I am really mad about this")['dominant_emotion'], 'anger')
         self.assertEqual(emotion_detector("I feel disgusted just hearing about this")['dominant_emotion'], 'disgust')
